@@ -1,0 +1,10 @@
+# Dane lokalne i pliki środowiskowe
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# Pliki edytorów
+.idea/
+.vscode/
+.DS_Store
